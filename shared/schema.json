@@ -1,0 +1,8 @@
+{
+  "User": ["id", "name", "email"],
+  "TestAttempt": ["id", "user_id", "test_type", "mode", "started_at", "submitted_at", "status"],
+  "Question": ["id", "test_type", "competency_tag", "difficulty_tier", "stem", "media_ref", "format_type"],
+  "Option": ["id", "question_id", "text", "score_weight", "rationale", "is_correct"],
+  "Response": ["id", "attempt_id", "question_id", "option_id(s)", "rank_or_rating", "time_spent_seconds"],
+  "ScoreSummary": ["attempt_id", "raw_score", "percentile_estimate", "competency_breakdown_json"]
+}
